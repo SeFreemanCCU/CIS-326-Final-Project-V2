@@ -1,0 +1,643 @@
+[
+  {
+    "id": "classic-gal",
+    "name": "Klassic Kenna Burger",
+    "price": 9.50,
+    "category": "burgers",
+    "image": "Klassic Kenna Burger.png",
+    "shortDescription": "Double smashed patties, crisp lettuce, tomato, pickles, onion.",
+    "description": "A balanced house burger with juicy beef, toasted bun, and the perfect amount of veggies. ",
+    "details": ["One beef patty", "Pickles, onion, lettuce, tomato", "Served on toasted brioche"],
+    "tags": ["Best Seller", "House Favorite", "Kenna's Favorite"]
+  },
+  {
+    "id": "pb-gal",
+    "name": "PB + Java Burger",
+    "price": 9.75,
+    "category": "burgers",
+    "image": "PBJava.jpg",
+    "shortDescription": "Beef patty, peanut butter glaze, espresso BBQ, lettuce, jalapenos.",
+    "description": "A bold sweet-and-savory burger featuring a juicy beef patty topped with creamy peanut butter and smoky espresso-infused BBQ sauce, balanced with crisp lettuce and a kick of jalapeno.",
+    "details": ["Beef patty", "Peanut butter glaze", "Espresso BBQ sause", "Lettuce, jalapenos", "Served on toasted brioche"],
+    "tags": ["A Coding Special", "Fresh"]
+  },
+  {
+    "id": "veg-gal",
+    "name": "Vegitaidan Burger",
+    "price": 9.75,
+    "category": "burgers",
+    "image": "Vegitaidan Burger.jpg",
+    "shortDescription": "Vegetarian patty, avocado, spinach, pickled onion, lemon aioli.",
+    "description": "A fresh vegetarian option with creamy avocado and a bright finish.",
+    "details": ["Vegetarian patty", "Avocado & spinach", "Pickled red onion", "Lemon aioli"],
+    "tags": ["Vegetarian", "Fresh"]
+  },
+  {
+    "id": "death-gal",
+    "name": "Leviathan Burger",
+    "price": 23.75,
+    "category": "burgers",
+    "image": "Leviathan Burger.png",
+    "shortDescription": "Four smash patties on 6 inch buns, avocado, lettuce, tomato, onion rings, pickles, bacon, and ketchup.",
+    "description": "More meal than most people can survive. Includes triple batch of hot-honey fries.",
+    "details": ["Four smash patties", "Avocado, lettuce, tomato", "Onion rings, pickles, bacon", "Hot-honey fries"],
+    "tags": ["Carnavore", "Death by Burger"]
+  },
+  {
+    "id": "han-gal",
+    "name": "Classic Han Burger",
+    "price": 11.5,
+    "category": "burgers",
+    "image": "Classic Han Burger.png",
+    "shortDescription": "Juicy beef patty, crisp lettuce, tomato, pickles, cucumber, onions, and house green sauce.",
+    "description": "A balanced house burger with juicy beef, toasted gluten-free bun, and a bright green herb sauce that makes it stand out.",
+    "details": ["Juicy beef patty", "Green herb sauce", "Pickles, onion, tomato, cucumber, lettuce", "Served on a tasty gluten-free bun"],
+    "tags": ["Allergy-Friendly", "Hannah's Favorite"]
+  },
+    {
+    "id": "bacon-gal",
+    "name": "Bacon Beach Burger",
+    "price": 12.5,
+    "category": "burgers",
+    "image": "Bacon Beach.png",
+    "shortDescription": "Beef patty, crispy bacon, grilled pineapple, BBQ sauce, lettuce, tomato.",
+    "description": " tropical twist on a classic burger—featuring a juicy beef patty stacked with crispy bacon, sweet grilled pineapple, and rich BBQ sauce, all balanced with fresh lettuce and tomato for a perfect beachside bite.",
+    "details": ["Juicy beef patty", "Crispy bacon", "Grilled pineapple", "BBQ sauce", "Lettuce & tomato", "Served on toasted brioche"],
+    "tags": ["Best Seller", "House Favorite", "Beachside Blast"]
+  },
+  {
+    "id": "Regular-Fries",
+    "name": "House Fries",
+    "price": 3.75,
+    "category": "Fries",
+    "image": "Regular Fries.png",
+    "shortDescription": "House-cut, Crispy, Perfectly Seasoned.",
+    "description": "Crispy, golden house-cut fries with a perfectly seasoned crunch and fluffy interior—served hot and fresh, just the way comfort food should be at Three Gals.",
+    "details": ["House Cut", "Perfectly Seasoned", "Comfort Food"],
+    "tags": ["Comfort Food", "Fresh"]
+  },
+  {
+    "id": "Cheesy-Fries",
+    "name": "Cheesy Fries",
+    "price": 4.25,
+    "category": "Fries",
+    "image": "Cheese Fries.png",
+    "shortDescription": "Crispy golden fries smothered in rich, melted cheese.",
+    "description": "A comforting classic loaded with gooey cheese over hot, crispy fries—perfect for sharing or keeping all to yourself.",
+    "details": ["Crispy house-cut fries", "Melted cheddar cheese", "Creamy, gooey texture", "Served hot and fresh"],
+    "tags": ["Cheesy", "Comfort Food"]
+  },
+  {
+    "id": "Guaco-Fries",
+    "name": "Guaco Gideon Fries",
+    "price": 4.75,
+    "category": "Fries",
+    "image": "Guaco Gideon.png",
+    "shortDescription": "Crispy golden fries topped with fresh guacamole, zesty seasoning, and a bold burst of flavor.",
+    "description": "A vibrant twist on a classic—hot, crispy fries loaded with creamy guacamole and finished with fresh, zesty toppings for the perfect balance of crunch and smoothness.",
+    "details": ["Crispy house-cut fries", "Fresh-made guacamole", "Zesty seasoning", "Served hot and fresh"],
+    "tags": ["Fresh", "Savory"]
+  },
+  {
+    "id": "Syler-Fries",
+    "name": "Syler Sweet Potato Fries",
+    "price": 4.25,
+    "category": "Fries",
+    "image": "Syler Sweet Potato.jpg",
+    "shortDescription": "Crispy sweet potato fries with a lightly caramelized exterior and soft, fluffy center.",
+    "description": "Perfectly fried sweet potato fries with a natural sweetness and a satisfying crunch—served hot and seasoned just right for a delicious twist on a classic favorite.",
+    "details": ["Crispy sweet potato fries", "Naturally sweet flavor", "Lightly seasoned", "Served hot and fresh"],
+    "tags": ["Sweet", "Savory"]
+  },
+  {
+    "id": "Seth-Fries",
+    "name": "The Seth Specialty Fries",
+    "price": 6.25,
+    "category": "Fries",
+    "image": "The Seth.jpg",
+    "shortDescription": "The Seth: a loaded basket of crispy fries piled high with jalapeños, bacon, and rich queso.",
+    "description": "A house favorite named after our in-house coding legend—this fully loaded fry basket brings the heat and flavor with melty queso, crispy bacon, and spicy jalapeños on top of golden, crunchy fries.",
+    "details": ["Crispy house-cut fries", "Melted queso", "Crispy bacon", "Sliced jalapeños"],
+    "tags": ["House Favorite", "Loaded"]
+  },
+  {
+    "id": "green-lemonade",
+    "name": "Green Lemonade",
+    "price": 5.5,
+    "category": "drinks",
+    "image": "Greenlemonade.png",
+    "shortDescription": "A refreshing blend of green tea, lemon, and natural sweeteners.",
+    "description": "A revitalizing drink that combines the freshness of green tea with the zesty kick of lemon.",
+    "details": ["Green tea", "Lemon", "Natural sweeteners"],
+    "tags": ["Fresh", "House Favorite"]
+  },
+  {
+    "id": "hot-dog",
+    "name": "OG Hot Dog",
+    "price": 1.75,
+    "category": "hot-dogs",
+    "image": "hotdog.jpg",
+    "shortDescription": "The original hot dog.",
+    "description": "An original hot dog with cost efficient ingredients and unique flavor.",
+    "details": ["Meat", "Bun", "Toppings"],
+    "tags": ["Classic", "Budget Friendly"]
+  },
+  {
+    "id": "chillin-dylan-dog",
+    "name": "Chillin Dylan Dog",
+    "price": 4.50,
+    "category": "hot-dogs",
+    "image": "Chillin Dylan Dog.png",
+    "shortDescription": "Grilled hot dog loaded with warm chili, cheese, and diced onions.",
+    "description": "A messy, hearty classic stacked with bold chili flavor and satisfying toppings.",
+    "details": ["Grilled hot dog", "Warm chili", "Shredded cheese", "Diced onions", "Toasted bun"],
+    "tags": ["Hearty", "Loaded"]
+  },
+  {
+    "id": "jalapeno-dog",
+    "name": "Jalapeño Dog",
+    "price": 4.25,
+    "category": "hot-dogs",
+    "image": "Jalapeno Dog.png",
+    "shortDescription": "Grilled hot dog topped with jalapeños, melted cheese, and spicy sauce.",
+    "description": "A bold and spicy hot dog built with heat and flavor in every bite.",
+    "details": ["Grilled hot dog", "Sliced jalapeños", "Melted cheese", "Spicy sauce", "Toasted bun"],
+    "tags": ["Spicy", "Bold"]
+  },
+  {
+  "id": "pickles-dog",
+  "name": "Pickles Dog",
+  "price": 4.25,
+  "category": "hot-dogs",
+  "image": "Pickle Dog.png",
+  "shortDescription": "Grilled hot dog stacked with fresh pickles and tangy flavor.",
+  "description": "A sharp, tangy twist on a classic hot dog, loaded with pickles for extra crunch and bite.",
+  "details": ["Grilled hot dog", "Sliced pickles", "Pickle relish", "Mustard", "Toasted bun"],
+  "tags": ["Tangy", "Crunchy"]
+  },
+  {
+    "id": "Soda",
+    "name": "Soda",
+    "price": 2.75,
+    "category": "drinks",
+    "image": "Normal Soda.png",
+    "shortDescription": "A refreshing beverage.",
+    "description": "A refreshing soda with a crisp bright taste and bubbly texture.",
+    "details": ["Carbonated water", "Artificial flavors", "Artificial Sweeteners"],
+    "tags": ["Refreshment", "Classic"]
+  },
+  {
+    "id": "vanilla-milkshake",
+    "name": "Drew-Nilla Shake",
+    "price": 7.5,
+    "category": "drinks",
+    "image": "Drew-nilla Shake.png",
+    "shortDescription": "A blend of vanilla ice cream and milk.",
+    "description": "A creamy and indulgent milkshake made with rich ice cream and smooth milk for a classic treat.",
+    "details": ["Ice cream", "Milk", "Vanilla"],
+    "tags": ["Indulgent", "Classic"]
+  },
+  {
+    "id": "chocolate-milkshake",
+    "name": "Chocolate Shake",
+    "price": 7.5,
+    "category": "drinks",
+    "image": "Chocolate Shake.png",
+    "shortDescription": "A flavorful blend of chocolate ice cream and milk.",
+    "description": "A rich and indulgent milkshake made with creamy chocolate ice cream and smooth milk for a delicious treat.",
+    "details": ["Chocolate ice cream", "Milk", "Chocolate syrup"],
+    "tags": ["Indulgent", "Classic"]
+  },
+  {
+    "id": "mint-milkshake",
+    "name": "Mint Shake",
+    "price": 7.75,
+    "category": "drinks",
+    "image": "Mint Shake.png",
+    "shortDescription": "A refreshing blend of mint and chocolate ice cream with milk.",
+    "description": "A delightful milkshake made with creamy mint and chocolate ice cream and smooth milk for a refreshing treat.",
+    "details": ["Mint ice cream", "Chocolate ice cream", "Milk"],
+    "tags": ["Indulgent", "House Favorite"]
+  },
+  {
+    "id": "Ketchup",
+    "name": "Ketchup",
+    "price": 0.00,
+    "category": "Toppings",
+    "shortDescription": "A tangy and savory condiment.",
+    "description": "A classic ketchup that adds a perfect flavor to any dish.",
+    "details": ["Tomatoes", "Vinegar", "Sugar", "Spices"],
+    "tags": ["Condiment", "Classic"]
+  },
+  {
+    "id": "Mustard",
+    "name": "Mustard",
+    "price": 0.00,
+    "category": "Toppings",
+    "shortDescription": "A tangy and savory condiment.",
+    "description": "A classic mustard that adds a tangy flavor to any dish.",
+    "details": ["Mustard seeds", "Spices"],
+    "tags": ["Condiment", "Classic"]
+  },
+  {
+    "id": "Pickles",
+    "name": "Pickles",
+    "price": 0.50,
+    "category": "Toppings",
+    "shortDescription": "A savory sliced pickle.",
+    "description": "A classic pickled cucumber to add to any dish.",
+    "details": ["Cucumbers", "Vinegar"],
+    "tags": ["Condiment", "Classic"]
+  },
+  {
+    "id": "Onions",
+    "name": "Onions",
+    "price": 0.50,
+    "category": "Toppings",
+    "shortDescription": "Sliced onions.",
+    "description": "Fresh sliced onions to add a crisp and flavorful bite to any dish.",
+    "details": ["Onions"],
+    "tags": ["Condiment", "Classic"]
+  },
+  {
+    "id": "Lettuce",
+    "name": "Lettuce",
+    "price": 0.50,
+    "category": "Toppings",
+    "shortDescription": "Fresh lettuce leaves.",
+    "description": "Crisp and fresh lettuce leaves to add a refreshing crunch to any dish.",
+    "details": ["Lettuce"],
+    "tags": ["Condiment", "Fresh"]
+  },
+  {
+    "id": "Tomato",
+    "name": "Tomato",
+    "price": 0.50,
+    "category": "Toppings",
+    "shortDescription": "Sliced tomatoes.",
+    "description": "Juicy and ripe sliced tomatoes to add a burst of flavor and freshness to any dish.",
+    "details": ["Tomatoes"],
+    "tags": ["Condiment", "Fresh"]
+  },
+  {
+    "id": "Bacon",
+    "name": "Bacon",
+    "price": 1.50,
+    "category": "Toppings",
+    "shortDescription": "Crispy bacon strips.",
+    "description": "Savory and crispy bacon strips to add a smoky flavor and satisfying crunch to any dish.",
+    "details": ["Pork", "Salt", "Spices"],
+    "tags": ["Condiment", "Indulgent"]
+  },
+  {
+    "id": "Avocado",
+    "name": "Avocado",
+    "price": 1.75,
+    "category": "Toppings",
+    "shortDescription": "Creamy avocado slices.",
+    "description": "Rich and creamy avocado slices to add a smooth texture and buttery flavor to any dish.",
+    "details": ["Avocado"],
+    "tags": ["Condiment", "Fresh"]
+  },
+  {
+    "id": "Jalapenos",
+    "name": "Jalapeños",
+    "price": 0.75,
+    "category": "Toppings",
+    "shortDescription": "Spicy jalapeño slices.",
+    "description": "Fiery and flavorful jalapeño slices to add a spicy kick and vibrant flavor to any dish.",
+    "details": ["Jalapeños"],
+    "tags": ["Condiment", "Spicy"]
+  },
+  {
+    "id": "Green-Herb-Sauce",
+    "name": "Green Herb Sauce",
+    "price": 0.50,
+    "category": "Toppings",
+    "shortDescription": "A vibrant green sauce made with fresh herbs.",
+    "description": "A zesty and flavorful green herb sauce made with a blend of fresh herbs, perfect for adding a burst of freshness to any dish.",
+    "details": ["Fresh herbs", "Olive oil", "Garlic", "Lemon juice"],
+    "tags": ["Condiment", "Fresh"]
+  },
+  {
+    "id": "Cheese",
+    "name": "Cheese",
+    "price": 0.75,
+    "category": "Toppings",
+    "shortDescription": "Melted cheese.",
+    "description": "Rich and creamy melted cheese to add a gooey texture and savory flavor to any dish.",
+    "details": ["Cheese"],
+    "tags": ["Condiment", "Indulgent"]
+  },
+  {
+    "id": "BBQ-Sauce",
+    "name": "BBQ Sauce",
+    "price": 0.50,
+    "category": "Toppings",
+    "shortDescription": "A smoky and tangy barbecue sauce.",
+    "description": "A flavorful barbecue sauce with a perfect balance of smoky, tangy, and sweet notes to enhance any dish.",
+    "details": ["Tomatoes", "Vinegar", "Sugar", "Spices"],
+    "tags": ["Condiment", "Savory"]
+  },
+  {
+    "id": "Peanut-Butter-Glaze",
+    "name": "Peanut Butter Glaze",
+    "price": 1.00,
+    "category": "Toppings",
+    "shortDescription": "A sweet and savory peanut butter glaze.",
+    "description": "A rich and flavorful peanut butter glaze that adds a perfect balance of sweetness and savoriness to any dish.",
+    "details": ["Peanut butter", "Honey", "Soy sauce"],
+    "tags": ["Condiment", "Sweet & Savory"]
+  },
+  {
+    "id": "Espresso-BBQ-Sauce",
+    "name": "Espresso BBQ Sauce",
+    "price": 1.00,
+    "category": "Toppings",
+    "shortDescription": "A bold and smoky espresso-infused barbecue sauce.",
+    "description": "A robust and flavorful barbecue sauce infused with rich espresso for a unique and bold taste that enhances any dish.",
+    "details": ["Tomatoes", "Vinegar", "Sugar", "Espresso", "Spices"],
+    "tags": ["Condiment", "Bold"]
+  },
+  {
+    "id": "Chocolate Syrup",
+    "name": "Chocolate Syrup",
+    "price": 0.75,
+    "category": "Mix-ins",
+    "shortDescription": "A sweet and rich chocolate syrup.",
+    "description": "A decadent and flavorful chocolate syrup that adds a rich, indulgent touch to any dish.",
+    "details": ["Chocolate", "Milk", "Sugar"],
+    "tags": ["Condiment", "Sweet"]
+  },
+  {
+    "id": "Lemon Aioli",
+    "name": "Lemon Aioli",
+    "price": 1.00,
+    "category": "Toppings",
+    "shortDescription": "A zesty and creamy lemon aioli.",
+    "description": "A bright and flavorful lemon aioli made with fresh lemon juice and creamy mayonnaise, perfect for adding a tangy kick to any dish.",
+    "details": ["Mayonnaise", "Lemon juice", "Garlic", "Olive oil"],
+    "tags": ["Condiment", "Fresh"]
+  },
+  {
+    "id": "Hot-Honey",
+    "name": "Hot Honey",
+    "price": 1.00,
+    "category": "Toppings",
+    "shortDescription": "A sweet and spicy hot honey sauce.",
+    "description": "A deliciously addictive hot honey sauce that combines the sweetness of honey with a fiery kick of chili peppers, perfect for drizzling over fries, burgers, or anything you want to add a sweet and spicy twist to.",
+    "details": ["Honey", "Chili peppers", "Vinegar"],
+    "tags": ["Condiment", "Sweet & Spicy"]
+  },
+  {
+    "id": "Onion-Rings",
+    "name": "Onion Rings",
+    "price": 1.50,
+    "category": "Toppings",
+    "shortDescription": "Crispy fried onion rings.",
+    "description": "Golden and crispy onion rings that add a satisfying crunch and savory flavor to any dish.",
+    "details": ["Onions", "Batter", "Fried"],
+    "tags": ["Condiment", "Indulgent"]
+  },
+  {
+    "id": "Gluten-Free-Bun",
+    "name": "Gluten-Free Bun",
+    "price": 2.00,
+    "category": "Toppings",
+    "shortDescription": "A soft and delicious gluten-free bun.",
+    "description": "A tasty and satisfying gluten-free bun that provides a perfect base for any burger without compromising on flavor or texture.",
+    "details": ["Gluten-free flour", "Yeast", "Sugar", "Salt"],
+    "tags": ["Bun", "Gluten-Free"]
+  },
+  {
+    "id": "Brioche-Bun",
+    "name": "Brioche Bun",
+    "price": 1.50,
+    "category": "Toppings",
+    "shortDescription": "A soft and buttery brioche bun.",
+    "description": "A rich and fluffy brioche bun that adds a touch of indulgence and a perfect balance of sweetness to any burger.",
+    "details": ["Flour", "Butter", "Eggs", "Sugar", "Yeast"],
+    "tags": ["Bun", "Indulgent"]
+  },
+  {
+    "id": "Lettuce-Wrap",
+    "name": "Lettuce Wrap",
+    "price": 0.00,
+    "category": "Toppings",
+    "shortDescription": "A fresh and crisp lettuce wrap.",
+    "description": "A light and refreshing lettuce wrap that provides a low-carb alternative to traditional buns while adding a crisp texture and fresh flavor to any burger.",
+    "details": ["Lettuce leaves"],
+    "tags": ["Bun", "Low-Carb"]
+  },
+  {
+    "id": "Caramel Syrup",
+    "name": "Caramel Syrup",
+    "price": 0.75,
+    "category": "Mix-ins",
+    "shortDescription": "A sweet and rich caramel syrup.",
+    "description": "A decadent and flavorful caramel syrup that adds a rich, indulgent touch to any dish.",
+    "details": ["Caramel", "Milk", "Sugar"],
+    "tags": ["Condiment", "Sweet"]
+  },
+  {
+    "id": "Ranch-Dressing",
+    "name": "Ranch Dressing",
+    "price": 0.75,
+    "category": "Toppings",
+    "shortDescription": "A creamy and tangy ranch dressing.",
+    "description": "A classic ranch dressing that combines creamy buttermilk with a blend of herbs and spices for a tangy and flavorful addition to any dish.",
+    "details": ["Buttermilk", "Mayonnaise", "Garlic", "Herbs", "Spices"],
+    "tags": ["Condiment", "Classic"]
+  },
+  {
+    "id": "Buffalo-Sauce",
+    "name": "Buffalo Sauce",
+    "price": 0.75,
+    "category": "Toppings",
+    "shortDescription": "A spicy and tangy buffalo sauce.",
+    "description": "A bold and flavorful buffalo sauce that combines the heat of hot sauce with a tangy kick, perfect for adding a spicy twist to any dish.",
+    "details": ["Hot sauce", "Butter", "Vinegar", "Garlic"],
+    "tags": ["Condiment", "Spicy"]
+  },
+  {
+    "id": "Blue-Cheese-Dressing",
+    "name": "Blue Cheese Dressing",
+    "price": 1.00,
+    "category": "Toppings",
+    "shortDescription": "A creamy and tangy blue cheese dressing.",
+    "description": "A rich and flavorful blue cheese dressing that combines creamy mayonnaise with tangy blue cheese crumbles for a delicious addition to any dish.",
+    "details": ["Mayonnaise", "Blue cheese", "Buttermilk", "Garlic"],
+    "tags": ["Condiment", "Indulgent"]
+  },
+  {
+    "id": "Sriracha-Mayo",
+    "name": "Sriracha Mayo",
+    "price": 0.75,
+    "category": "Toppings",
+    "shortDescription": "A spicy and creamy sriracha mayo.",
+    "description": "A flavorful sriracha mayo that combines the heat of sriracha sauce with the creaminess of mayonnaise for a deliciously spicy addition to any dish.",
+    "details": ["Mayonnaise", "Sriracha sauce", "Garlic"],
+    "tags": ["Condiment", "Spicy"]
+  },
+    {
+    "id": "Extra-Salt",
+    "name": "Extra Salt",
+    "price": 0.00,
+    "category": "Toppings",
+    "shortDescription": "Extra Salt.",
+    "description": "Extra salt to add a savory kick to any dish.",
+    "details": ["Salt"],
+    "tags": ["Condiment", "Savory"]
+  },
+      {
+    "id": "No-Salt",
+    "name": "No Salt",
+    "price": 0.00,
+    "category": "Toppings",
+    "shortDescription": "No Salt.",
+    "description": "No salt for those who prefer a less salty option or have dietary restrictions.",
+    "details": ["No Salt"],
+    "tags": ["Condiment", "Savory"]
+  },
+  {
+    "id": "mixin-oreo",
+    "name": "Oreo Crumbles",
+    "price": 1.00,
+    "category": "Mix-ins",
+    "shortDescription": "Crushed Oreo cookies for extra crunch.",
+    "description": "Classic crushed Oreo cookies that add a delicious chocolatey crunch to your shake.",
+    "details": ["Oreo cookies", "Crunchy texture"],
+    "tags": ["Mix-in", "Classic"]
+  },
+  {
+    "id": "mixin-chocolate-chips",
+    "name": "Chocolate Chips",
+    "price": 0.75,
+    "category": "Mix-ins",
+    "shortDescription": "Mini chocolate chips for extra chocolatey goodness.",
+    "description": "Sweet and bite-sized mini chocolate chips that melt in your mouth.",
+    "details": ["Mini chocolate chips", "Melty texture"],
+    "tags": ["Mix-in", "Indulgent"]
+  },
+  {
+    "id": "mixin-caramel",
+    "name": "Caramel Swirl",
+    "price": 0.75,
+    "category": "Mix-ins",
+    "shortDescription": "Rich caramel sauce swirled throughout.",
+    "description": "Smooth and creamy caramel sauce that adds a sweet, buttery flavor.",
+    "details": ["Caramel sauce", "Swirled"],
+    "tags": ["Mix-in", "Sweet"]
+  },
+  {
+    "id": "mixin-strawberry",
+    "name": "Fresh Strawberries",
+    "price": 1.25,
+    "category": "Mix-ins",
+    "shortDescription": "Fresh strawberry slices for fruity flavor.",
+    "description": "Sweet and juicy strawberry slices that add a fresh fruit taste.",
+    "details": ["Fresh strawberries", "Fruit"],
+    "tags": ["Mix-in", "Fresh"]
+  },
+  {
+    "id": "mixin-banana",
+    "name": "Fresh Banana",
+    "price": 1.00,
+    "category": "Mix-ins",
+    "shortDescription": "Fresh banana slices for creamy sweetness.",
+    "description": "Ripe banana slices that add natural sweetness and creamy texture.",
+    "details": ["Fresh banana", "Fruit"],
+    "tags": ["Mix-in", "Fresh"]
+  },
+  {
+    "id": "mixin-peanut-butter",
+    "name": "Peanut Butter",
+    "price": 0.50,
+    "category": "Mix-ins",
+    "shortDescription": "Creamy peanut butter for nutty richness.",
+    "description": "Smooth and creamy peanut butter that adds protein and rich nutty flavor.",
+    "details": ["Peanut butter", "Creamy"],
+    "tags": ["Mix-in", "Protein"]
+  },
+  {
+    "id": "mixin-almond",
+    "name": "Almond Butter",
+    "price": 1.00,
+    "category": "Mix-ins",
+    "shortDescription": "Smooth almond butter for a nutty twist.",
+    "description": "Creamy almond butter that adds a subtle nutty flavor with health benefits.",
+    "details": ["Almond butter", "Creamy"],
+    "tags": ["Mix-in", "Healthy"]
+  },
+  {
+    "id": "mixin-whipped-cream",
+    "name": "Whipped Cream",
+    "price": 0.25,
+    "category": "Mix-ins",
+    "shortDescription": "Light and fluffy whipped cream topping.",
+    "description": "Freshly whipped cream that adds a light, airy finish to your shake.",
+    "details": ["Whipped cream", "Light"],
+    "tags": ["Mix-in", "Classic"]
+  },
+  {
+    "id": "mixin-marshmallows",
+    "name": "Mini Marshmallows",
+    "price": 0.75,
+    "category": "Mix-ins",
+    "shortDescription": "Fluffy mini marshmallows for extra sweetness.",
+    "description": "Soft and sweet mini marshmallows that add a fun texture.",
+    "details": ["Mini marshmallows", "Fluffy"],
+    "tags": ["Mix-in", "Fun"]
+  },
+  {
+    "id": "mixin-coconut",
+    "name": "Toasted Coconut",
+    "price": 0.50,
+    "category": "Mix-ins",
+    "shortDescription": "Toasted coconut flakes for tropical flavor.",
+    "description": "Sweet and toasted coconut flakes that add a tropical crunch.",
+    "details": ["Toasted coconut", "Crunchy"],
+    "tags": ["Mix-in", "Tropical"]
+  },
+  {
+    "id": "mixin-raspberry",
+    "name": "Fresh Raspberries",
+    "price": 1.25,
+    "category": "Mix-ins",
+    "shortDescription": "Fresh raspberry pieces for tart sweetness.",
+    "description": "Bright and tangy fresh raspberries that add a burst of flavor.",
+    "details": ["Fresh raspberries", "Fruit"],
+    "tags": ["Mix-in", "Fresh"]
+  },
+  {
+    "id": "mixin-nutella",
+    "name": "Nutella",
+    "price": 0.50,
+    "category": "Mix-ins",
+    "shortDescription": "Rich hazelnut chocolate spread.",
+    "description": "Creamy Nutella that adds decadent hazelnut chocolate flavor.",
+    "details": ["Hazelnut chocolate", "Creamy"],
+    "tags": ["Mix-in", "Indulgent"]
+  },
+  {
+    "id": "mixin-espresso",
+    "name": "Espresso Shot",
+    "price": 1.00,
+    "category": "Mix-ins",
+    "shortDescription": "A shot of espresso for coffee kick.",
+    "description": "Rich espresso shot that adds bold coffee flavor and energy.",
+    "details": ["Espresso", "Coffee"],
+    "tags": ["Mix-in", "Energizing"]
+  },
+  {
+    "id": "mixin-cinnamon",
+    "name": "Cinnamon",
+    "price": 0.25,
+    "category": "Mix-ins",
+    "shortDescription": "Warm cinnamon spice.",
+    "description": "A dash of warm cinnamon that adds cozy spice flavor.",
+    "details": ["Cinnamon", "Spice"],
+    "tags": ["Mix-in", "Warm"]
+  }
+]
+

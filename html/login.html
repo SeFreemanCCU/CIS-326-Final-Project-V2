@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Login | Three Gals</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/login.css">
+</head>
+<body>
+  <div class="login-container">
+    <div class="login-card">
+      <div class="login-header">
+        <a class="brand" href="index.html">
+          <span class="brand-mark">3G</span>
+          <span>Three Gals</span>
+        </a>
+        <h1>Manager Login</h1>
+        <p>Access your orders management dashboard</p>
+      </div>
+      
+      <form id="loginForm">
+        <div class="error-message" id="errorMessage"></div>
+        
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input 
+            type="text" 
+            id="username" 
+            name="username" 
+            placeholder="Enter username"
+            autocomplete="username"
+            required
+          >
+        </div>
+        
+        <div class="form-group">
+          <label for="password">Password</label>
+          <input 
+            type="password" 
+            id="password" 
+            name="password" 
+            placeholder="Enter password"
+            autocomplete="current-password"
+            required
+          >
+        </div>
+        
+        <button type="submit" class="login-button">Login</button>
+        <button class="btn btn-secondary cancel-button">
+          <a data-nav href="index.html">Cancel</a>
+        </button>
+      </form>
+    </div>
+  </div>
+  
+  <script src="/Java/app.js"></script>
+  <script>
+      loginScript();
+  </script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders Management | Three Gals</title>
+  <link rel="stylesheet" href="/css/styles.css">
+  <link rel="stylesheet" href="/css/orders.css">
+
+</head>
+<body>
+  <div class="topbar">
+    <div class="container">
+      <span>Three Gals · Burgers, fries, and fresh green flavor</span>
+      <span>Orders Management System</span>
+    </div>
+  </div>
+
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="index.html">
+        <span class="brand-mark">3G</span>
+        <span>Three Gals</span>
+      </a>
+      <nav class="nav-links" aria-label="Main navigation">
+        <!-- <a data-nav href="index.html">Home</a> -->
+        <a data-nav href="orders.html" class="active">Orders</a>
+        <button class="logout-btn" id="logoutBtn">Logout</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="section">
+      <div class="container">
+        <div class="orders-header">
+          <div>
+            <h1>Orders Management</h1>
+            <p style="color: var(--muted); margin: 8px 0 0;">Total Orders: <span id="totalOrders">0</span></p>
+          </div>
+        </div>
+        
+        <div class="orders-container" id="ordersContainer">
+          <!-- Orders will be loaded here -->
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="/Java/app.js"></script>
+  <script>
+    checkLoginStatus();
+    loadOrders();
+  </script>
+</body>
+</html>

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "ORD-001",
+    "ticket":"01",
+    "orderNumber":1,
+    "customerName":"Abe",
+    "date": "2024-04-12",
+    "time": "14:30",
+    "items": [
+      { "menuName": "Klassic Kenna Burger", "quantity": 2, "toppings": "with Ketchup, Lettuce", "price": 9.50 },
+      { "menuName": "Crispy Fries", "quantity": 1, "toppings": "", "price": 4.50 }
+    ],
+    "total": 23.50,
+    "status": "ready"
+  },
+  {
+    "id": "ORD-002",
+    "ticket":"02",
+    "orderNumber":2,
+    "customerName":"Belle",
+    "date": "2024-04-12",
+    "time": "15:45",
+    "items": [
+      { "menuName": "PB + Java Burger", "quantity": 1, "toppings": "", "price": 9.75 },
+      { "menuName": "Garden Fresh Salad", "quantity": 1, "toppings": "", "price": 8.50 }
+    ],
+    "total": 18.25,
+    "status": "preparing"
+  },
+  {
+    "id": "ORD-003",
+    "ticket":"03",
+    "orderNumber":3,
+    "customerName":"Carson",
+    "date": "2024-04-11",
+    "time": "12:15",
+    "items": [
+      { "menuName": "Klassic Kenna Burger", "quantity": 3, "toppings":"with Lettuce, Pickles, Onions", "price": 9.50 },
+      { "menuName": "Crispy Fries", "quantity": 2, "toppings": "", "price": 4.50 },
+      { "menuName": "Milkshake", "quantity": 3, "toppings":"Chocolate Syrup", "price": 6.00 }
+    ],
+    "total": 53.00,
+    "status": "completed"
+  },
+  {
+    "id": "ORD-004",
+    "ticket":"04",
+    "orderNumber":4,
+    "customerName":"Debbie",
+    "date": "2024-04-11",
+    "time": "18:20",
+    "items": [
+      { "menuName": "Spicy Green Burger", "quantity": 1, "toppings":"with Bacon, Avocado", "price": 10.25 },
+      { "menuName": "Garden Fresh Salad", "quantity": 1, "toppings": "", "price": 8.50 }
+    ],
+    "total": 18.75,
+    "status": "ready"
+  },
+  {
+    "id": "ORD-005",
+    "ticket":"05",
+    "orderNumber":5,
+    "customerName":"Edgar",
+    "date": "2024-04-10",
+    "time": "11:30",
+    "items": [
+      { "menuName": "PB + Java Burger", "quantity": 2, "toppings": "", "price": 9.75 },
+      { "menuName": "Crispy Fries", "quantity": 2, "toppings": "", "price": 4.50 }
+    ],
+    "total": 28.50,
+    "status": "completed"
+  },
+  {
+    "id": "006",
+    "ticket":"06",
+    "orderNumber":6,
+    "customerName":"Flower",
+    "date": "2024-04-10",
+    "time": "16:00",
+    "items": [
+      { "menuName": "Klassic Kenna Burger", "quantity": 1, "price": 9.50, "topping":"with Ketchup, Mustard" }
+    ],
+    "total": 9.50,
+    "status": "preparing"
+  }
+]
