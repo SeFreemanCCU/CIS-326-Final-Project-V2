@@ -543,30 +543,27 @@ end;
 go
 
 create or alter procedure StartOrder
+    @number_that_does_not_match_original_requirements_and_therefore_shall_be_ignored int,
     @customer_name varchar(100)
 as
 begin
     set nocount on;
 
-    declare @new_order_id int;
     declare @current_ticket int = next value for AssignTicket;
 
-    select @new_order_id = isnull(max(order_id), 0) + 1
-    from Orders;
-
     insert into orders
-        (order_id, customer_name, status, order_time, ticket_number, total_amount)
+        (customer_name, status, order_time, ticket_number, total_amount)
     values
-        (@new_order_id, @customer_name, 'Open', getdate(), @current_ticket, 0.00);
+        (@customer_name, 'Open', getdate(), @current_ticket, 0.00);
 
-    select
+    select top 1
         o.order_id       as order_id,
         o.ticket_number  as Ticket,
         o.status         as OrderStatus,
         o.order_time     as OrderStarted,
         o.customer_name  as CustomerName
     from orders o
-    where o.order_id = @new_order_id;
+    order by order_id desc;
 end;
 Go
 
