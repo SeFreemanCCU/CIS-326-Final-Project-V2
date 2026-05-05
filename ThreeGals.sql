@@ -646,6 +646,28 @@ begin
 end;
 go
 
+create or alter procedure AllMixIns
+as
+begin
+    set nocount on;
+
+    select
+        slug_id as id,
+        topping_name as name,
+        price as price,
+        category as category,
+        image_name as image,
+        short_description as shortDescription,
+        full_description as description,
+        JSON_QUERY(details_json) as details,
+        JSON_QUERY(tags_json) as tags,
+        calories as calories
+    from toppings
+    where category like 'Mix-ins'
+    order by name;
+end;
+go
+
 ---------------------------------------------------------------------------
 --------------------- SECURITY PROCEDURES ---------------------		
 -- Begin with Logins
