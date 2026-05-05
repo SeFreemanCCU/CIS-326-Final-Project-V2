@@ -1,4 +1,4 @@
-const serverName = 'HUB-WORKSTATION';
+const serverName = 'DILLONS-MACBOOK';
 const databaseName = 'ThreeGals';
 let currentItem = null;
 
@@ -950,20 +950,28 @@ function DecodeOrders(jsonOrders)
   let listOfOrders = []
   jsonOrders.forEach((individualOrder) => {
     let checkingOrderNumber = individualOrder.OrderNumber
-    if ( !listOfOrders.includes(checkingOrderNumber)) 
+    if ( !listOfOrders.includes(checkingOrderNumber))
     {
     listOfOrders.push(individualOrder.OrderNumber)
-    
+
+    // Parse date/time per-order (not from the first row like baseModel)
+    let rowTimeDate = (individualOrder.Date || '').split(' ')
+    if (rowTimeDate.length == 1) rowTimeDate = (individualOrder.Date || '').split('T')
+    let rowDate = rowTimeDate[0] || orderDate
+    let rowTime = rowTimeDate[1] || orderTime
+    let rowTimeParts = rowTime.split(':')
+    rowTime = rowTimeParts[0] + ':' + (rowTimeParts[1] || '00')
+
     let anOrder = {
-      id : baseModel.ItemID,
+      id : individualOrder.ItemID,
       orderNumber : checkingOrderNumber,
-      ticket : baseModel.Ticket,
-      customerName : baseModel.Customer,
-      date : orderDate,
-      time : orderTime,
+      ticket : individualOrder.Ticket,
+      customerName : individualOrder.Customer,
+      date : rowDate,
+      time : rowTime,
       items : [],
       total : 0.0,
-      status : baseModel.Status
+      status : individualOrder.Status
     }
     orderList.push(anOrder)
   }
